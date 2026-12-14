@@ -46,9 +46,9 @@ The code uses `Office.context.mailbox.userProfile`, not the message's selected F
 
 GitHub Pages serves the files from this repository's `main` branch and root folder.
 
-- [Manifest](https://amin-alz.github.io/named-signature/manifest.xml)
-- [Runtime page](https://amin-alz.github.io/named-signature/autorun.html)
-- [Signature script](https://amin-alz.github.io/named-signature/signature.js)
+- [Manifest](https://ripplecollectivetech.github.io/named-signature/manifest.xml)
+- [Runtime page](https://ripplecollectivetech.github.io/named-signature/autorun.html)
+- [Signature script](https://ripplecollectivetech.github.io/named-signature/signature.js)
 
 No build step or package installation is required for these static files. Changes can be committed to `main` or merged into it from another branch. Wait for the Pages deployment to finish before testing.
 
