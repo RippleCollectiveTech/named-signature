@@ -6,15 +6,15 @@
     xsi:type="MailApp">
 
   <Id>a5b7bb1f-f125-48dc-bcc9-585272892417</Id>
-  <Version>1.0.0.4</Version>
+  <Version>1.0.0.5</Version>
   <ProviderName>Ripple Collective</ProviderName>
   <DefaultLocale>en-US</DefaultLocale>
 
   <DisplayName DefaultValue="Ripple Collective Signature" />
   <Description DefaultValue="Automatically adds the appropriate brand signature to new messages, replies, and forwards." />
 
-  <IconUrl DefaultValue="https://raw.githubusercontent.com/OfficeDev/Office-Add-in-samples/main/Samples/outlook-set-signature/assets/icon-32.png" />
-  <HighResolutionIconUrl DefaultValue="https://raw.githubusercontent.com/OfficeDev/Office-Add-in-samples/main/Samples/outlook-set-signature/assets/icon-80.png" />
+  <IconUrl DefaultValue="https://ripplecollectivetech.github.io/named-signature/assets/icon-32.png" />
+  <HighResolutionIconUrl DefaultValue="https://ripplecollectivetech.github.io/named-signature/assets/icon-80.png" />
   <SupportUrl DefaultValue="https://www.ripplecollective.ae" />
 
   <Hosts>
